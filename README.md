@@ -118,12 +118,12 @@ Identify highly active students for potential mentoring roles or certifications.
 Track monthly enrollment trends to adjust course scheduling and instructor allocation.
 
 7. References
+•	PostgreSQL Documentation: https://www.postgresql.org/docs/
+•	W3Schools. (2025). SQL JOIN Tutorial. Retrieved from
+https://www.w3schools.com/sql/sql_join.asp
+•	Silberschatz, A., Korth, H. F., & Sudarshan, S. (2019). Database System Concepts (7th ed.). McGraw-Hill Education.
+•	Academic references for LMS database design
 
-PostgreSQL official documentation: https://www.postgresql.org/docs/
-
-Course lectures and tutorials on SQL JOINs and Window Functions
-
-Academic and business sources for LMS database design
 
 8. Integrity Statement
 
