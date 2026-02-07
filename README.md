@@ -128,3 +128,4 @@ https://www.w3schools.com/sql/sql_join.asp
 8. Integrity Statement
 
 All sources were properly cited. Implementations and analysis represent original work. No AI-generated content was copied without attribution or adaptation."# SomaBox-LMS-Database" 
+9. all screenshots showing all steps are in a screenshots folder and a pdf documentation.
